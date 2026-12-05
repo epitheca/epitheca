@@ -1,37 +1,35 @@
 <?php
 // Modèle de configuration locale d'Epitheca (copier vers Constantes.php)
-if (defined('EPITHECA_CONSTANTES_LOADED')) {
-    return;
-}
-define('EPITHECA_CONSTANTES_LOADED', true);
 
 // Chemins et connexion à la base de données
-define ("CHEMIN", __DIR__ . "/");
-define ("CHEMIN_URL", "");
-define ("SERVEUR", "localhost");
-define ("BASE", "epitheca");
-define ("NOM", "utilisateur_sql");
-define ("PASSE", "mot_de_passe_sql");
+if (!defined('CHEMIN')) {
+    define("CHEMIN", "");
+}
+define("CHEMIN_URL", "");
+define("SERVEUR", "localhost");
+define("BASE", "epitheca");
+define("NOM", "utilisateur_sql");
+define("PASSE", "mot_de_passe_sql");
 
 // Paramètres génériques de la structure
-define ("NOM_APPLICATION", "Epitheca");
-define ("NOM_STRUCTURE", "Structure Naturaliste");
-define ("EMAIL_ADMIN", "contact@exemple.org");
+define("NOM_APPLICATION", "Epitheca");
+define("NOM_STRUCTURE", "Structure Naturaliste");
+define("EMAIL_ADMIN", "contact@exemple.org");
 
 // Constantes de traitement de l'application
-define ("INSERTION", "insert");
-define ("MAJ", "maj");
+define("INSERTION", "insert");
+define("MAJ", "maj");
 
 // Format de représentation d'une ligne d'une table
-define ("FORMAT_OBJET", "objet");
-define ("FORMAT_TABLEAU", "tableau");
+define("FORMAT_OBJET", "objet");
+define("FORMAT_TABLEAU", "tableau");
 
 // Lignes impaires de tableaux
-define ("COULEUR_LIGNES_IMPAIRES", "Silver");
+define("COULEUR_LIGNES_IMPAIRES", "Silver");
 
 // Mise en forme des éléments XML
-define ("ATTRIBUTS", "AT");
-define ("ELEMENTS", "EL");
+define("ATTRIBUTS", "AT");
+define("ELEMENTS", "EL");
 
 $NULL_observateurs = array(
     "email" => "",
