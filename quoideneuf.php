@@ -10,7 +10,7 @@ $session = ControleAcces ("quoideneuf.php", $_POST, session_id(), $bd);
     {
     $observateur = Chercheobservateurs ($session->email, $bd, FORMAT_OBJET);
 $code_obs = "$observateur->code_obs";
-Entete ("Base de données de l'association des naturalistes vendéens", "Quoi de neuf ?", $code_obs, $bd);
+Entete ("Epitheca", "Quoi de neuf ?", $code_obs, $bd);
 	}
 	?>
 	<div id="bloc-page">

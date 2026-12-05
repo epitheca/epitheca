@@ -2,7 +2,8 @@
 ini_set('display_errors',1);
 session_start();
 
-require("Util.php");
+require_once __DIR__ . '/Constantes.php';
+require_once __DIR__ . '/Util.php';
 require_once ("index_fonction.php");
 require_once ("index_pasdedonnee.php");
 
