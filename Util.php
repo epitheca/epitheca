@@ -1,4 +1,6 @@
 <?php
+// Inclusion des utilitaires de la base de données epitheca
+
 
 // Les fonctions générales
 require_once (CHEMIN."HTML.php");

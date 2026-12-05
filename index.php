@@ -4,8 +4,8 @@ session_start();
 
 require_once __DIR__ . '/Constantes.php';
 require_once __DIR__ . '/Util.php';
-require_once ("index_fonction.php");
-require_once ("index_pasdedonnee.php");
+require_once __DIR__ . '/index_fonction.php';
+require_once __DIR__ . '/index_pasdedonnee.php';
 
 // Connexion à la base
 $bd = Connexion (NOM, PASSE, BASE, SERVEUR);
