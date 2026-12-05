@@ -1,7 +1,7 @@
 <?php
 // Inclusion des utilitaires de la base de données epitheca
 
-
+require_once __DIR__ . '/Constantes.php';
 // Les fonctions générales
 require_once (CHEMIN."HTML.php");
 
